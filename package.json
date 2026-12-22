@@ -1,0 +1,19 @@
+{
+  "name": "tija",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,green \"npm run dev -w @tija/web\" \"npm run dev -w @tija/api\"",
+    "build": "npm run build -w @tija/api && npm run build -w @tija/web",
+    "lint": "npm run lint -w @tija/web",
+    "test": "npm run test -w @tija/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "shadcn": "^4.24.1"
+  }
+}

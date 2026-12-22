@@ -1,0 +1,888 @@
+[
+  {
+    "page": "landing",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 365
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-1440.png"
+  },
+  {
+    "page": "landing",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 365
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-1280.png"
+  },
+  {
+    "page": "landing",
+    "width": 1024,
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 514
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-1024.png"
+  },
+  {
+    "page": "landing",
+    "width": 768,
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 636
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-768.png"
+  },
+  {
+    "page": "landing",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 654
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-390.png"
+  },
+  {
+    "page": "landing",
+    "width": 360,
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Biashara yako. Udhibiti wako.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 6,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": {
+      "cls": "site-footer",
+      "display": "block",
+      "height": 799
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\landing-360.png"
+  },
+  {
+    "page": "login",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Dhibiti biashara yako kwa uhakika.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\login-1440.png"
+  },
+  {
+    "page": "login",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Dhibiti biashara yako kwa uhakika.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\login-390.png"
+  },
+  {
+    "page": "register",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Anza kusimamia biashara yako leo.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\register-1440.png"
+  },
+  {
+    "page": "register",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Anza kusimamia biashara yako leo.",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\register-390.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-1440.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-1280.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 1024,
+    "scrollWidth": 1024,
+    "clientWidth": 1024,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-1024.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 768,
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-768.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-390.png"
+  },
+  {
+    "page": "dashboard",
+    "width": 360,
+    "scrollWidth": 360,
+    "clientWidth": 360,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Muhtasari",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\dashboard-360.png"
+  },
+  {
+    "page": "sales",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mauzo & POS",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\sales-1440.png"
+  },
+  {
+    "page": "sales",
+    "width": 1280,
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mauzo & POS",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\sales-1280.png"
+  },
+  {
+    "page": "sales",
+    "width": 768,
+    "scrollWidth": 768,
+    "clientWidth": 768,
+    "overflow": 0,
+    "wide": [
+      "data-table",
+      "THEAD",
+      "TR",
+      "TH",
+      "TH"
+    ],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mauzo & POS",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\sales-768.png"
+  },
+  {
+    "page": "sales",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [
+      "data-table",
+      "THEAD",
+      "TR",
+      "TH",
+      "TH"
+    ],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mauzo & POS",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\sales-390.png"
+  },
+  {
+    "page": "products",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Bidhaa",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\products-1440.png"
+  },
+  {
+    "page": "products",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [
+      "data-table",
+      "THEAD",
+      "TR",
+      "num",
+      "TH"
+    ],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Bidhaa",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\products-390.png"
+  },
+  {
+    "page": "stock",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Stock",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\stock-1440.png"
+  },
+  {
+    "page": "stock",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [
+      "data-table",
+      "THEAD",
+      "TR",
+      "TH",
+      "TBODY"
+    ],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Stock",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\stock-390.png"
+  },
+  {
+    "page": "purchases",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Manunuzi",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\purchases-1440.png"
+  },
+  {
+    "page": "purchases",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [
+      "data-table",
+      "THEAD",
+      "TR",
+      "num",
+      "num"
+    ],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Manunuzi",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\purchases-390.png"
+  },
+  {
+    "page": "customers",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Wateja",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\customers-1440.png"
+  },
+  {
+    "page": "customers",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Wateja",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\customers-390.png"
+  },
+  {
+    "page": "debts",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 0,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [
+      "Uncaught"
+    ],
+    "screenshot": "D:\\tija\\screenshots\\debts-1440.png"
+  },
+  {
+    "page": "debts",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "",
+    "appShell": false,
+    "shadcnSidebar": false,
+    "brandImages": 0,
+    "brokenImages": 0,
+    "mobileNav": null,
+    "footer": null,
+    "jsErrors": [
+      "Uncaught"
+    ],
+    "screenshot": "D:\\tija\\screenshots\\debts-390.png"
+  },
+  {
+    "page": "expenses",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Matumizi",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\expenses-1440.png"
+  },
+  {
+    "page": "expenses",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Matumizi",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\expenses-390.png"
+  },
+  {
+    "page": "reports",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Ripoti",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\reports-1440.png"
+  },
+  {
+    "page": "reports",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Ripoti",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\reports-390.png"
+  },
+  {
+    "page": "settings",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mipangilio",
+    "appShell": true,
+    "shadcnSidebar": true,
+    "brandImages": 2,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "none"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 35
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\settings-1440.png"
+  },
+  {
+    "page": "settings",
+    "width": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflow": 0,
+    "wide": [],
+    "clipped": [],
+    "overlaps": [],
+    "h1": "Mipangilio",
+    "appShell": true,
+    "shadcnSidebar": false,
+    "brandImages": 1,
+    "brokenImages": 0,
+    "mobileNav": {
+      "display": "flex"
+    },
+    "footer": {
+      "cls": "app-footer",
+      "display": "flex",
+      "height": 65
+    },
+    "jsErrors": [],
+    "screenshot": "D:\\tija\\screenshots\\settings-390.png"
+  }
+]

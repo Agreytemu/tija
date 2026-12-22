@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="TIJA — your business, your control." />
+    <link rel="icon" type="image/png" href="/src/asset/1797873614503.png" />
+    <title>TIJA — Your Business. Your Control.</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      const favicon = document.querySelector('link[rel="icon"]');
+      if (favicon && new Date().getMonth() === 11) {
+        favicon.href = "/src/asset/chrismaslogo.png";
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
